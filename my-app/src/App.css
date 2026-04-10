@@ -2,58 +2,49 @@ body {
   font-family: Arial, sans-serif;
 }
 
-/* Main container */
 .app {
-    height: 100vh;              /* full screen height */
+  height: 100vh;     
   display: flex;
-  justify-content: center;    /* center horizontally */
-  align-items: center;    /* 👈 pushes form slightly to center like original */
+  justify-content: center;  
+  align-items: center;    
 }
 
-/* Form box (NO card look) */
 .form-box {
   width: 400px;
 }
 
-/* Heading */
 h2 {
   margin-bottom: 20px;
   font-weight: bold;
 }
 
-/* Form */
 form {
   display: flex;
   flex-direction: column;
 }
 
-/* Labels */
 label {
   margin-top: 15px;
   font-size: 14px;
   color: black;
 }
 
-/* Inputs */
 .input {
   padding: 8px;
   margin-top: 5px;
   border: 1px solid #ccc;
 }
 
-/* Error border */
 .error-border {
   border: 1px solid red;
 }
 
-/* Error text */
 .error {
   color: red;
   font-size: 12px;
   margin-top: 3px;
 }
 
-/* Button */
 .btn {
   margin-top: 20px;
   padding: 8px;
